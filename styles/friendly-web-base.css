@@ -1,0 +1,64 @@
+@import "./friendly-web-tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--mf-font-family-base);
+  font-size: var(--mf-text-size-base);
+  line-height: var(--mf-leading-base);
+  color: var(--mf-text-primary);
+  background: var(--mf-bg-primary);
+}
+
+a {
+  color: var(--mf-text-link-active);
+}
+
+a:hover {
+  color: var(--mf-text-link-hover);
+}
+
+.mf-section {
+  border-radius: var(--mf-radius-6);
+  background: var(--mf-bg-container);
+}
+
+.mf-card {
+  border: 1px solid var(--mf-border-container);
+  border-radius: var(--mf-radius-6);
+  background: var(--mf-bg-primary);
+}
+
+.mf-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--mf-space-8);
+  border-radius: var(--mf-radius-4);
+  border: 1px solid transparent;
+  font-family: var(--mf-font-family-base);
+  font-weight: var(--mf-font-weight-bold);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.mf-button--primary {
+  background: var(--mf-color-red-200);
+  color: var(--mf-text-inverse);
+}
+
+.mf-button--secondary {
+  background: var(--mf-bg-primary);
+  color: var(--mf-btn-text-enabled);
+  border-color: var(--mf-btn-text-enabled);
+}
+
+.mf-button--tertiary {
+  background: var(--mf-bg-container);
+  color: var(--mf-text-primary);
+}

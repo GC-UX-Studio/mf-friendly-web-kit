@@ -1,0 +1,110 @@
+:root {
+  /* Core neutrals */
+  --mf-color-gray-white: hsba(0, 0%, 100%, 1);
+  --mf-color-gray-50: hsba(0, 0%, 98%, 1);
+  --mf-color-gray-100: hsba(0, 0%, 96%, 1);
+  --mf-color-gray-200: hsba(0, 0%, 93%, 1);
+  --mf-color-gray-300: hsba(0, 0%, 87%, 1);
+  --mf-color-gray-400: hsba(0, 0%, 73%, 1);
+  --mf-color-gray-500: hsba(0, 0%, 40%, 1);
+  --mf-color-gray-600: hsba(0, 0%, 9%, 1);
+
+  /* Brand and status colors */
+  --mf-color-red-200: hsba(358, 88%, 93%, 1);
+  --mf-color-red-300: hsba(356, 100%, 79%, 1);
+  --mf-color-red-orange-300: hsba(10, 100%, 80%, 1);
+  --mf-color-orange-300: hsba(28, 100%, 95%, 1);
+  --mf-color-green-200: hsba(118, 79%, 53%, 1);
+  --mf-color-blue-200: hsba(214, 92%, 91%, 1);
+  --mf-color-blue-300: hsba(228, 83%, 71%, 1);
+
+  /* Semantic colors */
+  --mf-text-primary: var(--mf-color-gray-600);
+  --mf-text-secondary: var(--mf-color-gray-500);
+  --mf-text-disabled: var(--mf-color-gray-400);
+  --mf-text-link-active: var(--mf-color-blue-200);
+  --mf-text-link-hover: var(--mf-color-blue-300);
+  --mf-text-status-positive: var(--mf-color-green-200);
+  --mf-text-status-neutral: var(--mf-color-orange-300);
+  --mf-text-status-error: var(--mf-color-red-orange-300);
+  --mf-text-sale: var(--mf-color-red-200);
+  --mf-text-inverse: var(--mf-color-gray-white);
+  --mf-btn-text-enabled: var(--mf-color-red-200);
+  --mf-btn-text-hover: var(--mf-color-red-300);
+  --mf-bg-primary: var(--mf-color-gray-white);
+  --mf-bg-container: var(--mf-color-gray-50);
+  --mf-bg-product: var(--mf-color-gray-100);
+  --mf-bg-inverse: var(--mf-color-gray-600);
+  --mf-border-container: var(--mf-color-gray-300);
+  --mf-border-divider: var(--mf-color-gray-300);
+
+  /* Typography */
+  --mf-font-family-base: "Instrument Sans", sans-serif;
+  --mf-font-weight-regular: 400;
+  --mf-font-weight-medium: 500;
+  --mf-font-weight-bold: 700;
+  --mf-font-weight-black: 900;
+
+  --mf-text-size-xs: 12px;
+  --mf-text-size-sm: 14px;
+  --mf-text-size-base: 16px;
+  --mf-text-size-lg: 18px;
+  --mf-text-size-xl: 20px;
+  --mf-text-size-2xl: 22px;
+  --mf-text-size-3xl: 24px;
+  --mf-text-size-4xl: 26px;
+  --mf-text-size-5xl: 28px;
+  --mf-text-size-6xl: 32px;
+  --mf-text-size-7xl: 34px;
+  --mf-text-size-8xl: 36px;
+  --mf-text-size-9xl: 44px;
+  --mf-text-size-10xl: 58px;
+
+  --mf-leading-xs: 18px;
+  --mf-leading-sm: 20px;
+  --mf-leading-base: 22px;
+  --mf-leading-lg: 24px;
+  --mf-leading-xl: 26px;
+  --mf-leading-2xl: 28px;
+  --mf-leading-3xl: 30px;
+  --mf-leading-4xl: 32px;
+  --mf-leading-5xl: 34px;
+  --mf-leading-6xl: 38px;
+  --mf-leading-7xl: 40px;
+  --mf-leading-8xl: 42px;
+  --mf-leading-9xl: 40px;
+  --mf-leading-10xl: 42px;
+
+  /* Spacing */
+  --mf-space-0: 0;
+  --mf-space-2: 2px;
+  --mf-space-4: 4px;
+  --mf-space-8: 8px;
+  --mf-space-12: 12px;
+  --mf-space-16: 16px;
+  --mf-space-20: 20px;
+  --mf-space-24: 24px;
+  --mf-space-32: 32px;
+  --mf-space-40: 40px;
+  --mf-space-48: 48px;
+  --mf-space-56: 56px;
+  --mf-space-64: 64px;
+  --mf-space-72: 72px;
+  --mf-space-80: 80px;
+  --mf-space-96: 96px;
+  --mf-space-112: 112px;
+  --mf-gap-128: 128px;
+
+  /* Radius */
+  --mf-radius-2: 2px;
+  --mf-radius-4: 4px;
+  --mf-radius-6: 6px;
+  --mf-radius-full: 9999px;
+
+  /* Breakpoints */
+  --mf-breakpoint-sm: 375px;
+  --mf-breakpoint-md: 768px;
+  --mf-breakpoint-lg: 1024px;
+  --mf-breakpoint-xl: 1280px;
+  --mf-breakpoint-2xl: 1540px;
+}
